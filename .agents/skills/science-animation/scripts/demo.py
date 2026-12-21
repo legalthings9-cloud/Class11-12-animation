@@ -55,7 +55,7 @@ def laboratory(context, time):
     draw_axolotl(context, 232, 305, seconds=time, size=270)
     collision = ease((time - 1.4) / 2.5)
     for direction, color in [(1, (.16, .85, .86)), (-1, (.99, .26, .63))]:
-        x = 760 + direction * (136 - 87 * collision)
+        x = 760 + direction * (136 - 100 * collision)
         path(context, [(x, 296), (x + direction * 72, 231)], color, 11)
         disc(context, x, 296, 38, color)
         disc(context, x + direction * 72, 231, 18, color)
